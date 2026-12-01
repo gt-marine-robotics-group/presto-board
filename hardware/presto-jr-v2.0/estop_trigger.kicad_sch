@@ -5,7 +5,7 @@
 	(uuid "78cda1cc-b589-4154-9a8a-1e51a71b9a1c")
 	(paper "USLetter")
 	(title_block
-		(comment 1 "Currently using https://www.pololu.com/product/2801.\nWe should learn from their schematics in a future iteration.")
+		(comment 1 "Currently using https://www.pololu.com/product/2802.\nWe should learn from their schematics in a future iteration.")
 		(comment 2 "See https://www.codrey.com/electronic-circuits/poor-mans-rc-battle-switch-rc-relay/")
 	)
 	(lib_symbols
@@ -1769,6 +1769,26 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "NO PULL UP RESISTOR"
+		(exclude_from_sim no)
+		(at 127.254 78.994 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "8ac905ff-4662-4f2a-84fb-c0b0bdd70ca7")
+	)
+	(text "Updated A401's datasheet link and the title block note from Pololu 2801 \n(Digital Output, no MOSFET) to 2802 (Small Low-Side MOSFET), which is \nthe part this board actually uses. The footprint was already correct \n(Pololu_2802_RCSw)."
+		(exclude_from_sim no)
+		(at 79.502 71.374 0)
+		(effects
+			(font
+				(size 0.635 0.635)
+			)
+		)
+		(uuid "b28ddde2-6ac8-4581-a02f-2d9da1faf27b")
+	)
 	(junction
 		(at 128.27 96.52)
 		(diameter 0)
@@ -2694,7 +2714,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.pololu.com/product/2801"
+		(property "Datasheet" "https://www.pololu.com/product/2802"
 			(at 99.314 96.52 0)
 			(hide yes)
 			(show_name no)

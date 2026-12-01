@@ -984,6 +984,16 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "Changed from ESTOP_IN -> ESTOP_OUT so K301 Coil energizes. 10/18"
+		(exclude_from_sim no)
+		(at 100.838 78.486 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "332bc287-22d7-4bf3-9127-3966f7310d9e")
+	)
 	(text "HIGH: KILLED\nLOW: ACTIVE"
 		(exclude_from_sim no)
 		(at 172.72 92.202 0)
@@ -1177,7 +1187,7 @@
 		)
 		(uuid "a77eae76-efbb-415d-b065-033a6b57da73")
 	)
-	(hierarchical_label "ESTOP_IN"
+	(hierarchical_label "ESTOP_OUT"
 		(shape input)
 		(at 116.84 90.17 180)
 		(effects
